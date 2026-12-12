@@ -310,11 +310,6 @@ exports[`snapshot test 1`] = `
                     ],
                   },
                 },
-                "StringEquals": {
-                  "aws:SourceAccount": {
-                    "Ref": "AWS::AccountId",
-                  },
-                },
               },
               "Effect": "Allow",
               "Principal": {
