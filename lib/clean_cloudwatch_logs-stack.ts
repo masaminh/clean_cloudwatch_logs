@@ -55,6 +55,7 @@ export class CleanCloudwatchLogsStack extends cdk.Stack {
       timeout: cdk.Duration.minutes(1),
       tracing: lambda.Tracing.ACTIVE,
       runtime: lambda.Runtime.NODEJS_26_X,
+      memorySize: 256,
       functionName: lambdaFunctionNames.getLogGroups,
       logGroup: createLambdaLogGroup(this, 'GetLogGroupsLogGroup', lambdaFunctionNames.getLogGroups),
     })
@@ -75,6 +76,7 @@ export class CleanCloudwatchLogsStack extends cdk.Stack {
       timeout: cdk.Duration.minutes(5),
       tracing: lambda.Tracing.ACTIVE,
       runtime: lambda.Runtime.NODEJS_26_X,
+      memorySize: 256,
       functionName: lambdaFunctionNames.getLogStreams,
       logGroup: createLambdaLogGroup(this, 'GetLogStreamsLogGroup', lambdaFunctionNames.getLogStreams),
     })
@@ -93,6 +95,7 @@ export class CleanCloudwatchLogsStack extends cdk.Stack {
       timeout: cdk.Duration.minutes(15),
       tracing: lambda.Tracing.ACTIVE,
       runtime: lambda.Runtime.NODEJS_26_X,
+      memorySize: 256,
       functionName: lambdaFunctionNames.deleteLogStreams,
       logGroup: createLambdaLogGroup(this, 'DeleteLogStreamsLogGroup', lambdaFunctionNames.deleteLogStreams),
     })
