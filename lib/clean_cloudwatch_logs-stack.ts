@@ -54,7 +54,7 @@ export class CleanCloudwatchLogsStack extends cdk.Stack {
       architecture: lambda.Architecture.ARM_64,
       timeout: cdk.Duration.minutes(1),
       tracing: lambda.Tracing.ACTIVE,
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_26_X,
       functionName: lambdaFunctionNames.getLogGroups,
       logGroup: createLambdaLogGroup(this, 'GetLogGroupsLogGroup', lambdaFunctionNames.getLogGroups),
     })
@@ -74,7 +74,7 @@ export class CleanCloudwatchLogsStack extends cdk.Stack {
       architecture: lambda.Architecture.ARM_64,
       timeout: cdk.Duration.minutes(5),
       tracing: lambda.Tracing.ACTIVE,
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_26_X,
       functionName: lambdaFunctionNames.getLogStreams,
       logGroup: createLambdaLogGroup(this, 'GetLogStreamsLogGroup', lambdaFunctionNames.getLogStreams),
     })
@@ -92,7 +92,7 @@ export class CleanCloudwatchLogsStack extends cdk.Stack {
       architecture: lambda.Architecture.ARM_64,
       timeout: cdk.Duration.minutes(15),
       tracing: lambda.Tracing.ACTIVE,
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_26_X,
       functionName: lambdaFunctionNames.deleteLogStreams,
       logGroup: createLambdaLogGroup(this, 'DeleteLogStreamsLogGroup', lambdaFunctionNames.deleteLogStreams),
     })
@@ -111,7 +111,7 @@ export class CleanCloudwatchLogsStack extends cdk.Stack {
       architecture: lambda.Architecture.ARM_64,
       timeout: cdk.Duration.seconds(30),
       tracing: lambda.Tracing.ACTIVE,
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_26_X,
       functionName: lambdaFunctionNames.buildNotifyMessage,
       logGroup: createLambdaLogGroup(this, 'BuildNotifyMessageLogGroup', lambdaFunctionNames.buildNotifyMessage),
     })

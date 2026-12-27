@@ -15,15 +15,15 @@
     "deploy:jp": "cdk deploy CleanCloudwatchLogsStack-ap-northeast-1"
   },
   "devDependencies": {
-    "@tsconfig/node22": "^22.0.5",
-    "@types/node": "^22",
+    "@tsconfig/node26": "^26.0.2",
+    "@types/node": "^26.6.12",
     "aws-cdk": "^2.1146.1",
     "esbuild": "^0.28.1",
     "eslint": "^9",
     "eslint-config-flat-gitignore": "^2.1.0",
     "neostandard": "^0.12.2",
     "ts-node": "^10.9.2",
-    "typescript": "~5.9",
+    "typescript": "~6.0.3",
     "vitest": "^4.1.12"
   },
   "dependencies": {
