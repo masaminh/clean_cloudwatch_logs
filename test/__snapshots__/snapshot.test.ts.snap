@@ -610,6 +610,7 @@ exports[`snapshot test 1`] = `
             "Ref": "DeleteLogStreamsLogGroupF423A89B",
           },
         },
+        "MemorySize": 256,
         "Role": {
           "Fn::GetAtt": [
             "deletelogstreamsServiceRole859AA330",
@@ -734,6 +735,7 @@ exports[`snapshot test 1`] = `
             "Ref": "GetLogGroupsLogGroup1CD3D6E3",
           },
         },
+        "MemorySize": 256,
         "Role": {
           "Fn::GetAtt": [
             "getloggroupsServiceRole2F7300D4",
@@ -861,6 +863,7 @@ exports[`snapshot test 1`] = `
             "Ref": "GetLogStreamsLogGroupB6942BE3",
           },
         },
+        "MemorySize": 256,
         "Role": {
           "Fn::GetAtt": [
             "getlogstreamsServiceRoleF2C01167",
