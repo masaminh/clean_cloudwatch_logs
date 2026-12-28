@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "@aws-sdk/client-cloudwatch-logs": "^3.1197.0",
-    "@types/aws-lambda": "^8.10.133",
+    "@types/aws-lambda": "^8.10.166",
     "aws-cdk-lib": "^2.275.0",
     "aws-xray-sdk": "^3.5.3",
     "constructs": "^10.8.1",
